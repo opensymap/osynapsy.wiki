@@ -1,1 +1,1 @@
-Welcome to the osynapsy wiki!
+Osynapsy is a MVC PHP framework
