@@ -1,7 +1,11 @@
 # INSTALLATION
 
-composer require osynapsy.org/osynapsy
+It's recommended that you use [Composer](https://getcomposer.org/) to install Osynapsy.
 
-Create dir webroot and file index.php
+```bash
+$ composer require osynapsy.org/osynapsy "^0.2.0"
+```
+
+This install osynapsy and all required dependencies. Osynapsy require PHP 5.5.0 or newer.
 
 
