@@ -1,5 +1,3 @@
-# INSTALLATION
-
 It's recommended that you use [Composer](https://getcomposer.org/) to install Osynapsy.
 
 ```bash
